@@ -1,0 +1,169 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API specification
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: advisor
+    description: Product advisor chat operations
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  /products:
+    get:
+      operationId: listProducts
+      tags: [advisor]
+      summary: List the product catalog
+      description: Returns the full sample product catalog used by the advisor
+      responses:
+        "200":
+          description: Product catalog
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: "#/components/schemas/Product"
+  /recommend:
+    post:
+      operationId: recommendProducts
+      tags: [advisor]
+      summary: Get product recommendations for a shopper's stated need
+      description: >-
+        Sends the shopper's message and conversation history to the LLM,
+        grounded against the product catalog, and returns 0-3 matching
+        products plus a conversational reply.
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/RecommendInput"
+      responses:
+        "200":
+          description: Recommendation result
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RecommendResult"
+        "502":
+          description: Upstream LLM call failed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/RecommendError"
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    PriceTier:
+      type: string
+      enum: [Budget, Mid-range, Premium]
+    Product:
+      type: object
+      required:
+        - id
+        - brand
+        - category
+        - subcategory
+        - productName
+        - tags
+        - whyItFits
+        - priceTier
+      properties:
+        id:
+          type: string
+        brand:
+          type: string
+        category:
+          type: string
+        subcategory:
+          type: string
+        productName:
+          type: string
+        tags:
+          type: array
+          items:
+            type: string
+        whyItFits:
+          type: string
+        priceTier:
+          $ref: "#/components/schemas/PriceTier"
+    ChatTurn:
+      type: object
+      required:
+        - role
+        - content
+      properties:
+        role:
+          type: string
+          enum: [user, assistant]
+        content:
+          type: string
+    RecommendInput:
+      type: object
+      required:
+        - message
+      properties:
+        message:
+          type: string
+          minLength: 1
+        history:
+          type: array
+          items:
+            $ref: "#/components/schemas/ChatTurn"
+    ProductMatch:
+      type: object
+      required:
+        - product
+        - whyThisFits
+      properties:
+        product:
+          $ref: "#/components/schemas/Product"
+        whyThisFits:
+          type: string
+    RecommendResult:
+      type: object
+      required:
+        - reply
+        - matches
+        - needsClarification
+      properties:
+        reply:
+          type: string
+        matches:
+          type: array
+          items:
+            $ref: "#/components/schemas/ProductMatch"
+        needsClarification:
+          type: boolean
+    RecommendError:
+      type: object
+      required:
+        - error
+      properties:
+        error:
+          type: string
+

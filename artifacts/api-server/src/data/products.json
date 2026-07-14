@@ -1,0 +1,332 @@
+[
+  {
+    "id": "tide-free-gentle",
+    "brand": "Tide",
+    "category": "Laundry",
+    "subcategory": "Detergent",
+    "productName": "Tide Free & Gentle",
+    "tags": ["sensitive skin", "fragrance-free", "dye-free", "everyday laundry"],
+    "whyItFits": "No dyes or perfumes, formulated for sensitive skin",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "gain-flings-original",
+    "brand": "Gain",
+    "category": "Laundry",
+    "subcategory": "Detergent Pods",
+    "productName": "Gain Flings! Original",
+    "tags": ["strong scent", "convenience", "everyday laundry", "pods"],
+    "whyItFits": "Pre-measured pods with a long-lasting, bold scent",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "tide-hygienic-clean",
+    "brand": "Tide",
+    "category": "Laundry",
+    "subcategory": "Detergent",
+    "productName": "Tide Hygienic Clean Power Pods",
+    "tags": ["odor removal", "workout clothes", "deep clean", "pods"],
+    "whyItFits": "Extra cleaning boost for heavily soiled or odor-trapped fabrics",
+    "priceTier": "Premium"
+  },
+  {
+    "id": "downy-unstopables",
+    "brand": "Downy",
+    "category": "Laundry",
+    "subcategory": "Scent Booster",
+    "productName": "Downy Unstopables",
+    "tags": ["long-lasting scent", "freshness", "in-wash booster"],
+    "whyItFits": "In-wash beads that add long-lasting freshness to any laundry routine",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "downy-free-gentle",
+    "brand": "Downy",
+    "category": "Laundry",
+    "subcategory": "Fabric Softener",
+    "productName": "Downy Free & Gentle",
+    "tags": ["sensitive skin", "fragrance-free", "fabric softener"],
+    "whyItFits": "Softens fabric without dyes or perfumes for sensitive skin",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "dawn-ultra-dish",
+    "brand": "Dawn",
+    "category": "Home Care",
+    "subcategory": "Dish Soap",
+    "productName": "Dawn Ultra Dishwashing Liquid",
+    "tags": ["grease cutting", "everyday dishes", "dish soap"],
+    "whyItFits": "Cuts through grease fast on pots, pans, and everyday dishes",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "cascade-platinum",
+    "brand": "Cascade",
+    "category": "Home Care",
+    "subcategory": "Dishwasher Detergent",
+    "productName": "Cascade Platinum ActionPacs",
+    "tags": ["dishwasher", "spotless dishes", "tough food residue"],
+    "whyItFits": "Pre-measured pacs designed for spotless results on tough, dried-on food",
+    "priceTier": "Premium"
+  },
+  {
+    "id": "febreze-fabric-air",
+    "brand": "Febreze",
+    "category": "Home Care",
+    "subcategory": "Odor Eliminator",
+    "productName": "Febreze Fabric & Air Refresher",
+    "tags": ["odor removal", "fabric freshening", "pet odors", "everyday freshness"],
+    "whyItFits": "Neutralizes odors on fabric and in the air instead of masking them",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "swiffer-sweeper-kit",
+    "brand": "Swiffer",
+    "category": "Home Care",
+    "subcategory": "Floor Cleaning",
+    "productName": "Swiffer Sweeper Starter Kit",
+    "tags": ["hard floors", "dust and dirt", "quick cleanup", "convenience"],
+    "whyItFits": "Dry and wet cloths make quick floor cleanup simple without a mop and bucket",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "mr-clean-magic-eraser",
+    "brand": "Mr. Clean",
+    "category": "Home Care",
+    "subcategory": "Surface Cleaning",
+    "productName": "Mr. Clean Magic Eraser",
+    "tags": ["scuff marks", "tough stains", "walls", "surfaces"],
+    "whyItFits": "Lifts scuffs and tough marks off walls and surfaces with just water",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "pampers-swaddlers",
+    "brand": "Pampers",
+    "category": "Baby Care",
+    "subcategory": "Diapers",
+    "productName": "Pampers Swaddlers",
+    "tags": ["newborn", "softness", "everyday diapers"],
+    "whyItFits": "Soft, cushiony fit designed with newborn comfort in mind",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "pampers-baby-dry",
+    "brand": "Pampers",
+    "category": "Baby Care",
+    "subcategory": "Diapers",
+    "productName": "Pampers Baby Dry",
+    "tags": ["overnight use", "12-hour protection", "diapers"],
+    "whyItFits": "Up to 12 hours of dryness, a common pick for overnight wear",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "luvs-overnight",
+    "brand": "Luvs",
+    "category": "Baby Care",
+    "subcategory": "Diapers",
+    "productName": "Luvs Ultra Leakguards",
+    "tags": ["overnight use", "budget-friendly", "leak protection", "diapers"],
+    "whyItFits": "Leak-guard channels and a lower price point for busy, growing families",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "bounty-select-a-size",
+    "brand": "Bounty",
+    "category": "Baby Care",
+    "subcategory": "Paper Towels",
+    "productName": "Bounty Select-A-Size Paper Towels",
+    "tags": ["spills", "durability", "everyday cleanup"],
+    "whyItFits": "Tear-off sizing cuts waste while staying strong on big spills",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "charmin-ultra-soft",
+    "brand": "Charmin",
+    "category": "Baby Care",
+    "subcategory": "Toilet Paper",
+    "productName": "Charmin Ultra Soft",
+    "tags": ["softness", "everyday comfort", "toilet paper"],
+    "whyItFits": "A soft, everyday toilet paper pick for the whole household",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "always-radiant",
+    "brand": "Always",
+    "category": "Feminine Care",
+    "subcategory": "Pads",
+    "productName": "Always Radiant Pads",
+    "tags": ["heavy flow", "leak protection", "comfort"],
+    "whyItFits": "FlexFoam design with strong leak protection for heavier days",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "tampax-pearl",
+    "brand": "Tampax",
+    "category": "Feminine Care",
+    "subcategory": "Tampons",
+    "productName": "Tampax Pearl",
+    "tags": ["everyday use", "comfort", "smooth applicator"],
+    "whyItFits": "A smooth applicator and reliable everyday protection",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "head-shoulders-classic",
+    "brand": "Head & Shoulders",
+    "category": "Hair Care",
+    "subcategory": "Shampoo",
+    "productName": "Head & Shoulders Classic Clean",
+    "tags": ["dandruff", "flaking scalp", "everyday shampoo"],
+    "whyItFits": "A go-to everyday shampoo aimed at reducing flakes from dandruff",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "pantene-daily-moisture",
+    "brand": "Pantene",
+    "category": "Hair Care",
+    "subcategory": "Shampoo & Conditioner",
+    "productName": "Pantene Daily Moisture Renewal",
+    "tags": ["dryness", "everyday care", "moisture"],
+    "whyItFits": "A daily moisturizing routine for hair that tends to feel dry",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "herbal-essences-color-me-happy",
+    "brand": "Herbal Essences",
+    "category": "Hair Care",
+    "subcategory": "Shampoo & Conditioner",
+    "productName": "Herbal Essences Color Me Happy",
+    "tags": ["color-treated hair", "color protection", "everyday care"],
+    "whyItFits": "Formulated to help protect vibrancy in color-treated hair",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "native-shampoo-coconut-vanilla",
+    "brand": "Native",
+    "category": "Hair Care",
+    "subcategory": "Shampoo",
+    "productName": "Native Coconut & Vanilla Shampoo",
+    "tags": ["clean ingredients", "everyday care", "pleasant scent"],
+    "whyItFits": "A simple, naturally-derived everyday shampoo with a warm scent",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "olay-regenerist",
+    "brand": "Olay",
+    "category": "Skin Care",
+    "subcategory": "Moisturizer",
+    "productName": "Olay Regenerist Micro-Sculpting Cream",
+    "tags": ["fine lines", "hydration", "anti-aging look", "everyday moisturizer"],
+    "whyItFits": "A rich daily moisturizer aimed at firmer, more hydrated-looking skin",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "olay-sensitive-skin",
+    "brand": "Olay",
+    "category": "Skin Care",
+    "subcategory": "Moisturizer",
+    "productName": "Olay Sensitive Skin Fragrance-Free Moisturizer",
+    "tags": ["sensitive skin", "fragrance-free", "everyday moisturizer"],
+    "whyItFits": "A gentle, fragrance-free formula for skin that reacts easily",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "sk-ii-facial-treatment-essence",
+    "brand": "SK-II",
+    "category": "Skin Care",
+    "subcategory": "Essence",
+    "productName": "SK-II Facial Treatment Essence",
+    "tags": ["premium skincare", "hydration", "even-looking skin tone"],
+    "whyItFits": "A premium daily essence step for a refined, hydrated-looking complexion",
+    "priceTier": "Premium"
+  },
+  {
+    "id": "gillette-fusion5",
+    "brand": "Gillette",
+    "category": "Grooming",
+    "subcategory": "Razors",
+    "productName": "Gillette Fusion5",
+    "tags": ["close shave", "everyday shaving", "men's grooming"],
+    "whyItFits": "A five-blade razor built for a close everyday shave",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "venus-sensitive",
+    "brand": "Venus",
+    "category": "Grooming",
+    "subcategory": "Razors",
+    "productName": "Venus Sensitive",
+    "tags": ["sensitive skin", "smooth shave", "women's grooming"],
+    "whyItFits": "A comfort-focused blade guard designed for sensitive skin",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "old-spice-swagger",
+    "brand": "Old Spice",
+    "category": "Grooming",
+    "subcategory": "Deodorant",
+    "productName": "Old Spice Swagger Deodorant",
+    "tags": ["odor protection", "everyday use", "men's grooming", "long-lasting scent"],
+    "whyItFits": "All-day odor protection with a classic, bold scent",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "braun-series-7",
+    "brand": "Braun",
+    "category": "Grooming",
+    "subcategory": "Electric Shavers",
+    "productName": "Braun Series 7 Electric Shaver",
+    "tags": ["electric shave", "convenience", "men's grooming", "travel-friendly"],
+    "whyItFits": "A rechargeable electric shaver for a fast routine without water or foam",
+    "priceTier": "Premium"
+  },
+  {
+    "id": "crest-3d-white",
+    "brand": "Crest",
+    "category": "Oral Care",
+    "subcategory": "Toothpaste",
+    "productName": "Crest 3D White Toothpaste",
+    "tags": ["whitening", "everyday brushing", "stain removal"],
+    "whyItFits": "An everyday toothpaste aimed at removing surface stains for a brighter look",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "oral-b-io-series",
+    "brand": "Oral-B",
+    "category": "Oral Care",
+    "subcategory": "Electric Toothbrush",
+    "productName": "Oral-B iO Series Electric Toothbrush",
+    "tags": ["plaque removal", "everyday brushing", "tech-assisted brushing"],
+    "whyItFits": "Smart pressure sensing and timers to support a thorough everyday brushing routine",
+    "priceTier": "Premium"
+  },
+  {
+    "id": "vicks-vaporub",
+    "brand": "Vicks",
+    "category": "Health Care",
+    "subcategory": "Topical Rub",
+    "productName": "Vicks VapoRub",
+    "tags": ["cough and cold comfort", "topical rub", "nighttime routine"],
+    "whyItFits": "A topical rub many households keep on hand as part of a cold-weather routine",
+    "priceTier": "Budget"
+  },
+  {
+    "id": "metamucil-fiber",
+    "brand": "Metamucil",
+    "category": "Health Care",
+    "subcategory": "Fiber Supplement",
+    "productName": "Metamucil Fiber Supplement",
+    "tags": ["daily fiber", "digestive routine", "everyday wellness"],
+    "whyItFits": "A daily psyllium fiber supplement for general digestive wellness routines",
+    "priceTier": "Mid-range"
+  },
+  {
+    "id": "pepto-bismol-original",
+    "brand": "Pepto-Bismol",
+    "category": "Health Care",
+    "subcategory": "Digestive Relief",
+    "productName": "Pepto-Bismol Original Liquid",
+    "tags": ["upset stomach comfort", "on-the-go relief", "digestive routine"],
+    "whyItFits": "A familiar on-hand pick households reach for after a heavy or upsetting meal",
+    "priceTier": "Budget"
+  }
+]

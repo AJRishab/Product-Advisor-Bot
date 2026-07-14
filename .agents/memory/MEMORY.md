@@ -1,0 +1,1 @@
+- [OpenRouter free-model reliability](openrouter-free-models.md) — free-tier OpenRouter models are flaky (429s, non-JSON replies); prefer `openrouter/free` auto-router + one retry over pinning a specific `:free` model slug.
